@@ -10,7 +10,9 @@ Notebooks bij de eendaagse workshop **Optimalisatie**: lineair programmeren (LP)
 - **Google Colab** (Google-account nodig): klik op een Colab-knop. De eerste codecel installeert PuLP.
 - **Lokaal**: `pip install -r requirements.txt` en open de map `notebooks/` in Jupyter.
 
-Werk in de **opgave** en vul de `TODO`'s in. Spiek pas daarna in de **uitwerking**; die bevat ook de uitvoer.
+Elk notebook is een begeleide leesroute in kleine stappen. Per stap lees je waarom je hem zet en wat je moet doen. Een ✅ controle laat zien wat je zou moeten zien, en een 💬 denkvraag zet je aan het nadenken.
+
+Werk in de **opgave** en vul de cellen met `TODO` zelf in. Loop je vast? Klap dan de 💡 hint open: die geeft een denkrichting, geen antwoord. De **uitwerking** bevat dezelfde stappen, met ingevulde code, de uitvoer en per stap een 📝 toelichting.
 
 ## Programma en notebooks
 
